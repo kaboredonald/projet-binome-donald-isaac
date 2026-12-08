@@ -19,6 +19,8 @@ namespace BiblioGest.Forms
             btnQuitter.Click += BtnQuitter_Click;
             btnLivres.Click += BtnLivres_Click;
             btnRecherche.Click += BtnRecherche_Click;
+            btnAdherents.Click += BtnAdherents_Click;
+            btnEmprunts.Click += BtnEmprunts_Click;
         }
 
 
@@ -246,9 +248,21 @@ namespace BiblioGest.Forms
             }
         }
 
-        private void btnLivres_Click_1(object sender, EventArgs e)
+        private void BtnAdherents_Click(object? sender, EventArgs e)
         {
+            using (FrmAdherents formulaire = new())
+                formulaire.ShowDialog(this);
 
+            ChargerStatistiques();
+        }
+
+        private void BtnEmprunts_Click(object? sender, EventArgs e)
+        {
+            using (FrmEmprunts formulaire = new())
+                formulaire.ShowDialog(this);
+
+            ChargerStatistiques();
+            ChargerDerniersLivres();
         }
     }
 }

@@ -155,7 +155,6 @@
             btnLivres.Text = "▣   Livres";
             btnLivres.TextAlign = ContentAlignment.MiddleLeft;
             btnLivres.UseVisualStyleBackColor = false;
-            btnLivres.Click += btnLivres_Click_1;
             // 
             // btnRecherche
             // 
